@@ -1,0 +1,8 @@
+ROAD STRIKER: HYPER DRIVE — PWA + PIXEL ID
+
+1. Publique as adições das regras do Firebase (FUNCOES-SPEC-APPROVED.txt) conforme o pacote anterior, se ainda não fez. Não modifique as regras dos outros jogos.
+2. Envie ao GitHub: index.html, pixel-sdk.js, sw.js, manifest.webmanifest e a pasta icons/ inteira. Os TXT e payload.json são apenas referência.
+3. Abra o site HTTPS no Chrome/Edge. Use Instalar jogo se disponível, ou o menu de instalação do navegador. No iOS, Safari > Compartilhar > Adicionar à Tela de Início. A orientação depende do dispositivo.
+4. Aguarde o primeiro carregamento completo com internet para preencher o cache; o jogo local pode abrir offline depois. O login/sincronização do Pixel ID requer internet.
+
+O HTML do jogo tem cerca de 21 MB, com recursos incorporados. O primeiro acesso pode ser demorado. SDK, ficha, IDs e regras das 37 conquistas permanecem iguais ao pacote anterior. As 20 conquistas antigas não são convertidas.

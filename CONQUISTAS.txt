@@ -1,0 +1,37 @@
+01. BRONZE — Licença estelar — Conclua 5 corridas.
+02. BRONZE — Ritmo orbital — Conclua 15 corridas.
+03. BRONZE — Caçador de pódios — Conquiste pódio em 5 etapas diferentes.
+04. BRONZE — Primeiro esquadrão — Vença 3 etapas diferentes.
+05. BRONZE — Terra conquistada — Obtenha pódio nas 8 etapas da Terra.
+06. BRONZE — Hangar em serviço — Conclua 3 corridas com cada uma das 5 naves.
+07. BRONZE — Piloto de combate — Destrua 25 rivais em corridas concluídas.
+08. BRONZE — Patrulha espacial — Destrua 20 drones em corridas concluídas.
+09. BRONZE — Rota desobstruída — Destrua 20 obstáculos especiais em corridas concluídas.
+10. BRONZE — Anéis de energia — Atravesse 50 portais de turbo válidos em corridas concluídas.
+11. BRONZE — Reserva de emergência — Colete 30 células de energia em corridas concluídas.
+12. BRONZE — Motor em brasa — Alcance 415 km/h e termine a corrida.
+13. BRONZE — Sem perdas — Conclua 5 corridas no pódio sem perder a nave.
+14. BRONZE — Trajetória limpa — Conclua 3 corridas no pódio sem colisões nem danos.
+15. BRONZE — Controle térmico — Conquiste 3 pódios sem esgotar o turbo.
+16. BRONZE — Fim de reserva — Conquiste 3 pódios terminando com até 15% de turbo.
+17. BRONZE — Caminho livre — Supere 100 ondas de obstáculos sem falhar, em corridas concluídas.
+18. BRONZE — Estrela do difícil — Conquiste pódio em 5 etapas diferentes no Difícil ou Mestre.
+19. SILVER — Anéis de Saturno — Conquiste pódio nas 8 etapas de Saturno.
+20. SILVER — Expedição de Jade — Conquiste pódio em 24 etapas diferentes.
+21. SILVER — Frota vitoriosa — Vença pelo menos 3 corridas com cada uma das 5 naves.
+22. SILVER — Esquadrão de elite — Destrua 125 rivais em corridas concluídas.
+23. SILVER — Sentinela orbital — Destrua 100 drones em corridas concluídas.
+24. SILVER — Quebra-satélites — Destrua 100 obstáculos especiais em corridas concluídas.
+25. SILVER — Fluxo constante — Atravesse 300 portais válidos em corridas concluídas.
+26. SILVER — Mestre da reserva — Colete 150 células em corridas concluídas.
+27. SILVER — Sequência perfeita — Vença 3 corridas consecutivas sem colisões nem danos. Abandonos quebram a sequência.
+28. SILVER — Velocidade de eclipse — Alcance 435 km/h e termine a corrida.
+29. SILVER — Além de Marte — Conquiste pódio em 40 etapas diferentes.
+30. SILVER — Piloto Mestre — Conquiste pódio em 12 etapas diferentes no Mestre 16-bit.
+31. GOLD — Domínio galáctico — Conquiste pódio nas 64 etapas.
+32. GOLD — Rei das estrelas — Vença 40 etapas diferentes.
+33. GOLD — Ases do universo — Destrua 500 rivais em corridas concluídas.
+34. GOLD — Órbita imaculada — Vença 15 etapas diferentes sem colisões nem danos.
+35. GOLD — Lenda 16-bit — Vença 24 etapas diferentes no Mestre 16-bit.
+36. GOLD — Maratona infinita — Conclua 150 corridas.
+37. PIXEL — Hyper Drive absoluto — Desbloqueie as outras 36 conquistas.

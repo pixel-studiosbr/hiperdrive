@@ -1,0 +1,12 @@
+1. Na função spec(game), antes do fallback final ': []', acrescente o ramo (mantendo Lili e Ayla):
+
+    : game == 'hyper-drive' ? ["hyper_drive_01","hyper_drive_02","hyper_drive_03","hyper_drive_04","hyper_drive_05","hyper_drive_06","hyper_drive_07","hyper_drive_08","hyper_drive_09","hyper_drive_10","hyper_drive_11","hyper_drive_12","hyper_drive_13","hyper_drive_14","hyper_drive_15","hyper_drive_16","hyper_drive_17","hyper_drive_18","hyper_drive_19","hyper_drive_20","hyper_drive_21","hyper_drive_22","hyper_drive_23","hyper_drive_24","hyper_drive_25","hyper_drive_26","hyper_drive_27","hyper_drive_28","hyper_drive_29","hyper_drive_30","hyper_drive_31","hyper_drive_32","hyper_drive_33","hyper_drive_34","hyper_drive_35","hyper_drive_36","hyper_drive_37"]
+    : [];
+
+2. Na função approved(game, payload), dentro da lista de fichas autorizadas, acrescente:
+
+    || (game == 'hyper-drive' &&
+        hashing.sha256(payload.toUtf8()).toHexString().lower() ==
+        '55e3a9e559c0c0c8ba51938b220957e57661610c8f3b8438c446632cb7171e3d')
+
+Mantenha as verificações de tipo/tamanho, as assinaturas da Lili e Ayla e o restante das regras. O ID hyper-drive já pertence à lista known. Se sua regra atual tiver outro formato, preserve a lógica e acrescente a condição equivalente.

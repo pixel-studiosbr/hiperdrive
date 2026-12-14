@@ -1,0 +1,18 @@
+// Substitua SOMENTE as duas funções correspondentes nas regras atuais.
+// Mantém os 25 IDs da Lili e os 50 IDs da Ayla Puzzle.
+function spec(game) {
+  return game == 'lili' ? ["lili_01", "lili_02", "lili_03", "lili_04", "lili_05", "lili_06", "lili_07", "lili_08", "lili_09", "lili_10", "lili_11", "lili_12", "lili_13", "lili_14", "lili_15", "lili_16", "lili_17", "lili_18", "lili_19", "lili_20", "lili_21", "lili_22", "lili_23", "lili_24", "lili_25"]
+    : game == 'ayla-puzzle' ? ["ayla_puzzle_01", "ayla_puzzle_02", "ayla_puzzle_03", "ayla_puzzle_04", "ayla_puzzle_05", "ayla_puzzle_06", "ayla_puzzle_07", "ayla_puzzle_08", "ayla_puzzle_09", "ayla_puzzle_10", "ayla_puzzle_11", "ayla_puzzle_12", "ayla_puzzle_13", "ayla_puzzle_14", "ayla_puzzle_15", "ayla_puzzle_16", "ayla_puzzle_17", "ayla_puzzle_18", "ayla_puzzle_19", "ayla_puzzle_20", "ayla_puzzle_21", "ayla_puzzle_22", "ayla_puzzle_23", "ayla_puzzle_24", "ayla_puzzle_25", "ayla_puzzle_26", "ayla_puzzle_27", "ayla_puzzle_28", "ayla_puzzle_29", "ayla_puzzle_30", "ayla_puzzle_31", "ayla_puzzle_32", "ayla_puzzle_33", "ayla_puzzle_34", "ayla_puzzle_35", "ayla_puzzle_36", "ayla_puzzle_37", "ayla_puzzle_38", "ayla_puzzle_39", "ayla_puzzle_40", "ayla_puzzle_41", "ayla_puzzle_42", "ayla_puzzle_43", "ayla_puzzle_44", "ayla_puzzle_45", "ayla_puzzle_46", "ayla_puzzle_47", "ayla_puzzle_48", "ayla_puzzle_49", "ayla_puzzle_50"]
+    : game == 'hyper-drive' ? ["hyper_drive_01", "hyper_drive_02", "hyper_drive_03", "hyper_drive_04", "hyper_drive_05", "hyper_drive_06", "hyper_drive_07", "hyper_drive_08", "hyper_drive_09", "hyper_drive_10", "hyper_drive_11", "hyper_drive_12", "hyper_drive_13", "hyper_drive_14", "hyper_drive_15", "hyper_drive_16", "hyper_drive_17", "hyper_drive_18", "hyper_drive_19", "hyper_drive_20", "hyper_drive_21", "hyper_drive_22", "hyper_drive_23", "hyper_drive_24", "hyper_drive_25", "hyper_drive_26", "hyper_drive_27", "hyper_drive_28", "hyper_drive_29", "hyper_drive_30", "hyper_drive_31", "hyper_drive_32", "hyper_drive_33", "hyper_drive_34", "hyper_drive_35", "hyper_drive_36", "hyper_drive_37"]
+    : [];
+}
+
+function approved(game, payload) {
+  return payload is string && payload.size() <= 100000 && (
+    (game == 'lili' && hashing.sha256(payload.toUtf8()).toHexString().lower() == '2a46523d41ca3812b5e19ac5c6b878fa4f2646bf3028ddf8d24675ecdaadb001') ||
+    (game == 'ayla-puzzle' && hashing.sha256(payload.toUtf8()).toHexString().lower() == 'f5de70c8f2aa015a2194202d80e5e5e1328131c0d684f66dad43964ebf23d37d') ||
+    (game == 'hyper-drive' && hashing.sha256(payload.toUtf8()).toHexString().lower() == '55e3a9e559c0c0c8ba51938b220957e57661610c8f3b8438c446632cb7171e3d')
+  );
+}
+// Se já cadastrou outros jogos, preserve os respectivos ramos também.
+// Não crie funções duplicadas. O restante das regras permanece como está.
